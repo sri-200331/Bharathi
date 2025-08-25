@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.sidenav{
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 250px;
+    background-color:pink;
+    color: white;    
+    
+    font-family: Arial, Helvetica, sans-serif;
+}
+.sidenav h1{
+    color: black;
+    padding: 50px;
+}
+.sidenav a{
+    text-decoration: none;
+    color: black;
+    padding: 20px;
+    display: block;
+
+}
+.sidenav a:hover{  
+    color: white;
+
+
+}
+
+.topnav{
+    position: fixed;
+    top: 0px;
+    bottom: 500px;
+    left: 250px;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(241, 234, 235);
+    
+    
+}
+
+.topimage{
+    position: fixed;
+    top: 130px;
+    bottom: 0px;
+    left: 250px;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  
+    
+}
+.childimage img{
+    width: 280px;
+    height: 200px;
+    border-radius: 10px;
+}
+.childimage p{
+    font-weight: bold;
+    margin: 0;
+    text-align: center;
+}
+.topimage1{
+    position: fixed;
+    top: 130px;
+    bottom: 0px;
+    left: 250px;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  
+    
+}
+.childimage1 img{
+    width: 280px;
+    height: 200px;
+    border-radius: 10px;
+}
+.childimage1 p{
+    font-weight: bold;
+    margin: 0;
+    text-align: center;
+}
+.topimage2{
+    position: fixed;
+    top: 130px;
+    bottom: 0px;
+    left: 250px;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  
+    
+}
+.childimage2 img{
+    width: 280px;
+    height: 200px;
+    border-radius: 10px;
+}
+.childimage2 p{
+    font-weight: bold;
+    margin: 0;
+    text-align: center;
+}
+.topimage3{
+    position: fixed;
+    top: 130px;
+    bottom: 0px;
+    left: 250px;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  
+    
+}
+.childimage3 img{
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+}
+.childimage3 p{
+    font-weight: bold;
+    margin: 0;
+    text-align: center;
+}
